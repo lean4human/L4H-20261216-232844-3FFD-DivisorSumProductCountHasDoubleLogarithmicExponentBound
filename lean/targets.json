@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-232844-3FFD-DivisorSumProductCountHasDoubleLogarithmicExponentBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "0a6bdc9a0a09255b8c7ae17e59800adf5f04a203222ba31476162c0a16276220",
+      "source": {
+        "revision": "85cd4c39650e394dd64b8453d89ac44809fbb295",
+        "path": "README.md",
+        "sha256": "2c958f32f3d5824619ea6eacfeef5b38bc52f2790f5caccbddc29f4883e62b10",
+        "authors": [
+          "T. F. Bloom"
+        ],
+        "locator": "Erdős Problems 1060, first question, asking whether the exponent can have any positive numerator over the double logarithm",
+        "prior_credit": "T. F. Bloom is credited for the wording in the Erdős Problems entry. The entry cites Problem B11 in Richard K. Guy’s book. The original proposer and date remain unverified."
+      },
+      "reading": {
+        "en": {
+          "statement": "As $n\\to\\infty$, is $f(n)\\le n^{o(1/\\log\\log n)}$? Equivalently, for every real $\\varepsilon>0$, does there exist an integer $N\\ge 3$ such that every integer $n\\ge N$ satisfies the following bound?\n\n$$f(n)\\le n^{\\varepsilon/\\log\\log n}$$",
+          "title": "A double-logarithm exponent bound for the divisor-sum product count (Erdős Problem 1060, first question)",
+          "value": "This target asks how slowly the number of representations can grow, with the reciprocal of the double logarithm setting the scale for the exponent."
+        },
+        "zh": {
+          "statement": "当 $n\\to\\infty$ 时，是否有 $f(n)\\le n^{o(1/\\log\\log n)}$？等价地，对每个实数 $\\varepsilon>0$，是否存在整数 $N\\ge 3$，使每个整数 $n\\ge N$ 都满足以下不等式？\n\n$$f(n)\\le n^{\\varepsilon/\\log\\log n}$$",
+          "title": "约数和乘积表示次数的双重对数指数上界（埃尔德什第 1060 题第一问）",
+          "value": "把双重对数的倒数固定为指数的比较尺度，明确表示次数的上界需要随该尺度缩小到什么程度。"
+        }
+      }
+    }
+  }
 }
